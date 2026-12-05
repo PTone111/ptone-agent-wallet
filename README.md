@@ -1,6 +1,6 @@
 # PTone Agent Wallet
 
-**[Live demo](https://a-tao990.github.io/ptone-agent-wallet/)** · **[Narrated demo video](https://youtu.be/qIpUldMDLdQ)**
+**[Live demo](https://ptone111.github.io/ptone-agent-wallet/)** · **[Narrated demo video](https://youtu.be/qIpUldMDLdQ)**
 
 **A WIF-gated, user-confirm agent wallet for Robinhood Chain.** The agent proposes a transfer; *you* sign every transaction in your own wallet; an on-chain registry enforces your caps (per-tx, total, expiry, recipient allow-list). You can revoke at any time.
 
@@ -33,7 +33,7 @@
 | Each agent payment (`execute`) | the payment amount, in WIF |
 | `setPolicy` / `revoke` / `approve(0)` | 0 (ETH gas only) |
 
-You can check this yourself, with no wallet: open the [live page](https://a-tao990.github.io/ptone-agent-wallet/) and press **Verify on mainnet now**. It re-checks the pinned contract and re-reads the 8 real transactions straight from Robinhood Chain, and shows the WIF amount each one moved (from the chain, not from this page). At the time of writing: register = 1 WIF, the self-transfer = 0.1 WIF, the other six = 0.
+You can check this yourself, with no wallet: open the [live page](https://ptone111.github.io/ptone-agent-wallet/) and press **Verify on mainnet now**. It re-checks the pinned contract and re-reads the 8 real transactions straight from Robinhood Chain, and shows the WIF amount each one moved (from the chain, not from this page). At the time of writing: register = 1 WIF, the self-transfer = 0.1 WIF, the other six = 0.
 
 Design intent (a hypothesis, **not measured retention or revenue**): the account gate makes WIF a prerequisite for using the agent, and because spending rights expire and are capped, a user who keeps using the agent keeps moving WIF through it.
 
